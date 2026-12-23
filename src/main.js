@@ -738,7 +738,7 @@ function renderLeads() {
    No backend. No email sending. Opens visitor's email app.
 ─────────────────────────────────────────────────────────── */
 function buildMailtoLink(d) {
-  const recipient = 'kyzelkreates@gmail.com';
+  const recipient = 'contact@kyzelkreates.co.uk';
   const subject = `New 4P3X Verse™ Enquiry — ${d.interest} — ${d.name || d.org || 'Enquiry'}`;
   const summary = `${d.name} is interested in ${d.interest}, mainly around ${d.area}. Budget / scale: ${d.budget}.`;
   const body = [
